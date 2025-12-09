@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BSQ Holding | Future-Driven Innovation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+      // Force Dark Mode Default
+      if (localStorage.theme === 'light') {
+        document.documentElement.classList.remove('dark');
+      } else {
+        document.documentElement.classList.add('dark');
+      }
+
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              bsq: {
+                // Primary
+                blue: '#1B59FF',       // BSQ Blue (Main corporate)
+                midnight: '#0E0F1A',   // Deep Midnight (Primary dark base)
+                
+                // Secondary
+                violet: '#7A3EFE',     // Ultraviolet Glow (Innovation/Highlights)
+                sky: '#C7D9FF',        // Soft Sky (Light UI)
+                
+                // Accents
+                emerald: '#18C67C',    // Emerald Pulse (Sustainability)
+                amber: '#FFB83F',      // Solar Amber (Attention/Badges)
+                
+                // Neutrals
+                cloud: '#F5F7FA',      // Cloud White (Main BG)
+                pearl: '#D7DCE4',      // Pearl Grey (Borders)
+                slate: '#556070',      // Slate Grey (Body Text)
+                white: '#FFFFFF',
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              display: ['Montserrat', 'sans-serif'],
+            },
+            boxShadow: {
+              'soft': '0 4px 20px -2px rgba(27, 89, 255, 0.1)',
+              'glow': '0 0 30px -5px rgba(122, 62, 254, 0.3)',
+              'glass': '0 8px 32px 0 rgba(31, 38, 135, 0.37)',
+            },
+            backgroundImage: {
+              'gradient-mesh': 'radial-gradient(at 0% 0%, rgba(27,89,255,0.15) 0px, transparent 50%), radial-gradient(at 100% 100%, rgba(122,62,254,0.15) 0px, transparent 50%)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #0E0F1A;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #556070;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #1B59FF;
+      }
+      
+      .gradient-primary {
+        background: linear-gradient(135deg, #1B59FF 0%, #7A3EFE 100%);
+      }
+      
+      .text-gradient {
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+        background-image: linear-gradient(135deg, #1B59FF, #7A3EFE);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.556.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "framer-motion": "https://aistudiocdn.com/framer-motion@^12.23.25",
+    "@supabase/supabase-js": "https://aistudiocdn.com/@supabase/supabase-js@^2.87.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-bsq-cloud dark:bg-bsq-midnight text-bsq-midnight dark:text-bsq-cloud transition-colors duration-300 antialiased selection:bg-bsq-blue selection:text-white">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
